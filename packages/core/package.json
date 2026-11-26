@@ -1,0 +1,28 @@
+{
+  "name": "zeijack-core",
+  "version": "0.3.1",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./ast-grep": {
+      "types": "./ast-grep.d.ts",
+      "default": "./ast-grep.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "ast-grep.js",
+    "ast-grep.d.ts"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
